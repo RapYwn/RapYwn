@@ -1,8 +1,11 @@
-# Rafli Yuwan Igas Arima
-
-Informatics Undergraduate at Universitas Teknologi Digital Indonesia (Semester 5).  
-Focusing on Web Development, Front-End & UI Engineering.  
-Building digital experiences that matter — turning ideas into polished experiences on any screen size.
+<div align="center">
+  <img src="https://rafliyuwania.vercel.app/images/profile-new.jpg" alt="Rafli Yuwan" style="width: 200px; height: 200px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 8px 32px 0 rgba(0,0,0,0.37);" />
+  
+  <h1>Rafli Yuwan Igas Arima</h1>
+  <p>Informatics Undergraduate at Universitas Teknologi Digital Indonesia (Semester 5).<br>
+  Focusing on Web Development, Front-End & UI Engineering.<br>
+  Building digital experiences that matter.</p>
+</div>
 
 ---
 

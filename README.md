@@ -6,6 +6,12 @@ Building digital experiences that matter — turning ideas into polished experie
 
 ---
 
+### Contribution Graph
+
+![Pac-Man Contribution Graph](./pacman-contribution-graph.svg)
+
+---
+
 ### Selected Work
 
 #### SaranKos

@@ -1,41 +1,39 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=soft&color=auto&height=200&section=header&text=Rafli%20Yuwan&fontSize=70&animation=fadeIn&fontAlignY=38" />
-  
-  <h3>Front-end Developer | UI/UX Enthusiast</h3>
-  
-  <p align="center">
-    <a href="https://github.com/RapYwn">
-      <img src="https://img.shields.io/github/followers/RapYwn?label=Followers&style=social" />
-    </a>
-  </p>
+# Rafli Yuwan Igas Arima
 
-  ---
-</div>
-
-### 🥖 Featured Projects
-
-| Project | Description |
-| :--- | :--- |
-| [**RaRoti**](https://github.com/RapYwn/RaRoti) | Website Bakery Artisan Premium dengan nuansa hangat & modern. |
-| [**RapsDcant**](https://github.com/RapYwn/RapsDcant) | Butik Parfum Mewah dengan estetika editorial & luxury. |
-| [**SaranKos**](https://github.com/RapYwn/SaranKos) | Landing Page Kos Modern yang responsif & minimalis. |
-
-### 🛠️ Tech Stack
-
-- **Languages:** HTML5, CSS3, JavaScript (ES6+)
-- **Design:** UI/UX, Minimalist Aesthetics, Reveal Animations
-- **Tools:** Git, GitHub, VS Code
-
-### 📫 Let's Connect
-
-- **Email:** rafliyuwani.aa@gmail.com
-- **Location:** Jakarta, Indonesia
-
-<div align="center">
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api?username=RapYwn&show_icons=true&theme=soft&hide_border=true&bg_color=00000000" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RapYwn&layout=compact&theme=soft&hide_border=true&bg_color=00000000" height="150" />
-</div>
+Informatics Undergraduate at Universitas Teknologi Digital Indonesia (Semester 5).  
+Focusing on Web Development, Front-End & UI Engineering.  
+Building digital experiences that matter — turning ideas into polished experiences on any screen size.
 
 ---
-<p align="center">"Crafting digital experiences with patience and precision."</p>
+
+### Selected Work
+
+#### SaranKos
+A modern platform designed for fast and efficient boarding house searches.
+- **Stack:** HTML5, CSS3, JavaScript
+- **Source:** [github.com/RapYwn/SaranKos](https://github.com/RapYwn/SaranKos.git)
+
+#### RapsDcant
+An elegant static-web perfume boutique site with a minimalist layout and a charming color palette.
+- **Stack:** HTML5, CSS3, JavaScript
+- **Source:** [github.com/RapYwn/RapsDcant](https://github.com/RapYwn/RapsDcant.git)
+
+#### RaRoti
+A web-based baking platform for ordering and managing roti (bread) online.
+- **Stack:** HTML5, CSS3, JavaScript
+- **Source:** [github.com/RapYwn/RaRoti](https://github.com/RapYwn/RaRoti.git)
+
+---
+
+### Tech Stack
+
+- **Languages & Frameworks:** HTML5, CSS3, JavaScript, React, Next.js, Tailwind CSS, PHP, Java, Python
+- **Tools:** Git, GitHub, VS Code, Figma, Node.js, MySQL
+
+---
+
+### Contact & Links
+
+- **Email:** rafliyuwani.aa@gmail.com
+- **Portfolio:** [rafliyuwania.vercel.app](https://rafliyuwania.vercel.app/)
+- **Location:** Yogyakarta, Indonesia
